@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uzoewulu Kaeto | Portfolio</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+    <style>
+        body {
+            position: relative;
+            background-color: #121212;
+        }
+
+        .navbar {
+            background-color: #000;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: white;
+        }
+
+        section {
+            min-height: 100vh;
+            padding: 100px 20px;
+        }
+
+        #home {
+            background: linear-gradient(135deg, #1a0420, #3c1361);
+            color: white;
+            text-align: center;
+        }
+
+        #about {
+            background-color: #246dec;
+            color: white;
+        }
+
+        #skills {
+            background-color: #1f7a4d;
+            color: white;
+        }
+
+        #contact {
+            background-color: #222;
+            color: white;
+        }
+
+        h1, h2 {
+            margin-bottom: 20px;
+        }
+
+        .skill-card {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body data-spy="scroll" data-target="#navbarNav" data-offset="50">
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <a class="navbar-brand" href="#">Uzoewulu Kaeto</a>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills">Skills</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="d-flex flex-column justify-content-center">
+        <div class="container">
+            <h1>Hi, I'm Uzoewulu Kaeto</h1>
+            <p class="lead">
+                A passionate web developer focused on creating clean,
+                responsive, and user-friendly websites.
+            </p>
+            <a href="#about" class="btn btn-light mt-3">Learn More</a>
+        </div>
+    </section>
+
+    
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>
+                I am Uzoewulu Kaeto, a dedicated developer with a passion
+                for technology and problem-solving. I enjoy building
+                websites and applications that provide meaningful
+                experiences for users.
+            </p>
+
+            <p>
+                My goal is to continuously improve my skills and contribute
+                to innovative projects that make a positive impact.
+            </p>
+        </div>
+    </section>
+
+
+    <section id="skills">
+        <div class="container">
+            <h2>My Skills</h2>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <h4>HTML</h4>
+                        <p>Creating structured and accessible web pages.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <h4>CSS</h4>
+                        <p>Designing responsive and attractive interfaces.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <h4>JavaScript</h4>
+                        <p>Adding interactivity and dynamic functionality.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+
+            <p>Email: briankaet@gmail.com</p>
+            <p>Phone: +234 XXX XXX XXXX</p>
+
+            <button class="btn btn-primary">
+                Send Message
+            </button>
+        </div>
+    </section>
+
+    
+
+</body>
+</html>
